@@ -33,3 +33,21 @@
   --accent-cta-text: #121212;
   --shadow-sm: 0 2px 8px rgba(0,0,0,0.2);
 }
+/* =========================================================
+   Détection automatique du mode sombre du téléphone
+   ========================================================= */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-base: #121212;
+    --bg-elevated: #1E1E1E;
+    --bg-subtle: #2A2A2A;
+    
+    --text-primary: #F5F5F5;
+    --text-secondary: #A0A0A0;
+    --border-color: #333333;
+    
+    --accent-cta: #FFFFFF;
+    --accent-cta-text: #121212;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.2);
+  }
+}
